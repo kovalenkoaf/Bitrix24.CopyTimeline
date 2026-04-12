@@ -18,7 +18,7 @@
   <li>\SB\Deals::copyDealCotactTimeline - проброс таймлайна контакта сделки</li>
 </ul>
 
- Методы используют прямые запросы к БД для ускорения получения даннях с помощью <strong>LEFT JOIN</strong>
+ Методы используют прямые запросы к таблицам <strong>b_crm_act_bind</strong> и <strong>b_crm_act</strong> БД для ускорения получения даннях с помощью <strong>LEFT JOIN</strong>
 
 
 
